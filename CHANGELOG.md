@@ -5,6 +5,16 @@ All notable changes will be documented in this file in accordance with
 
 ## \[Unreleased]
 
+## [1.2.1] - 2026-08-20
+
+### Changed
+
+- Depend on `docker.config.clean` 1.1.1, which pins its jq image. 1.1.0 resolved `backplane/jq:latest`,
+  and that tag now runs as `nobody` and cannot write the op's `/output` file, failing every build that
+  reaches it with `can't create /output: Permission denied`.
+
+## [1.2.0] - 2025-03-04
+
 ### Added
 
 - Optional parameter for specifying the target stage in the dockerfile (`dockerfileStage`) to build.
