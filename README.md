@@ -9,7 +9,7 @@ Example usage:
 
 ```yml
   op:
-    ref: github.com/opspec-pkgs/docker.build.localimage#1.2.0
+    ref: github.com/opspec-pkgs/docker.build.localimage#1.2.1
     inputs:
       imageName: my-image
       dockerfile: $(/Dockerfile)
@@ -23,7 +23,7 @@ Example usage:
 
 ```yml
   op:
-    ref: github.com/opspec-pkgs/docker.build.localimage#1.2.0
+    ref: github.com/opspec-pkgs/docker.build.localimage#1.2.1
     inputs:
       imageName: my-image
       dockerfile: $(/Dockerfile)
@@ -38,20 +38,20 @@ Example usage:
 ## Visualize
 
 ```shell
-opctl ui github.com/opspec-pkgs/docker.build.localimage#1.2.0
+opctl ui github.com/opspec-pkgs/docker.build.localimage#1.2.1
 ```
 
 ## Run
 
 ```
-opctl run github.com/opspec-pkgs/docker.build.localimage#1.2.0
+opctl run github.com/opspec-pkgs/docker.build.localimage#1.2.1
 ```
 
 ## Compose
 
 ```yaml
 op:
-  ref: github.com/opspec-pkgs/docker.build.localimage#1.2.0
+  ref: github.com/opspec-pkgs/docker.build.localimage#1.2.1
   inputs:
     dockerSocket:  # 👈 required; provide a value
     dockerfileStage:  # 👈 required; provide a value
